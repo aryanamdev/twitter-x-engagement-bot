@@ -1,0 +1,107 @@
+# ===========================
+# OS FILES
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# NODE / JAVASCRIPT
+# ===========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+.next/
+.nuxt/
+vite.config.ts.timestamp*
+.vite/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# ===========================
+# PYTHON
+# ===========================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+coverage.xml
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Pyenv / Poetry / PDM
+.python-version
+poetry.lock
+pdm.lock
+__pypackages__/
+
+# ===========================
+# VS CODE / IDE
+# ===========================
+.vscode/
+.vscode-test/
+.idea/
+*.swp
+
+# ===========================
+# DOCKER
+# ===========================
+docker-data/
+*.pid
+
+# ===========================
+# LOGS & TEMP FILES
+# ===========================
+logs/
+*.log
+*.tmp
+tmp/
+temp/
